@@ -1,9 +1,9 @@
 {
  "schema": 2,
- "dbVersion": 2026113007,
- "file": "nfl_db-2026113007.json",
- "bytes": 985534,
- "players": 15036,
+ "dbVersion": 2026120707,
+ "file": "nfl_db-2026120707.json",
+ "bytes": 986115,
+ "players": 15045,
  "clubs": 32,
- "contentHash": "b9ac8d3cc8dffbd71b8c5291a139a2167a12ca2f4247337b7d4d965a66b30b77"
+ "contentHash": "c8cb39b041c876ca47c6d8fffa061593eab4169dc5bd082c92cdb9a5a0481a74"
 }
