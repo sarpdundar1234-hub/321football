@@ -1,9 +1,9 @@
 {
  "schema": 2,
- "dbVersion": 2026121501,
- "file": "football_db-2026121501.json",
- "bytes": 772618,
+ "dbVersion": 2026122115,
+ "file": "football_db-2026122115.json",
+ "bytes": 772616,
  "players": 19568,
  "clubs": 193,
- "contentHash": "b7df1fce427ddbfe964dd5a6209ea9943e7b0a8bf0b2a6b207d53ed2f08917e8"
+ "contentHash": "3261212f922e55cf03d39d6862ee86127dce53dd2fee3a5a8de404afd7c6f0ec"
 }
