@@ -1,9 +1,9 @@
 {
  "schema": 2,
- "dbVersion": 2026122115,
- "file": "cfb_db-2026122115.json",
- "bytes": 1361024,
- "players": 19928,
+ "dbVersion": 2026122816,
+ "file": "cfb_db-2026122816.json",
+ "bytes": 1361150,
+ "players": 19930,
  "clubs": 170,
- "contentHash": "f059968bb3ba185db75df2586e0a387f44a6411bace2def5a31dd97458f29703"
+ "contentHash": "e884b3dc01367683a7d0752752f1510d7a8a5825f9d649431ca6ad555d488a78"
 }
